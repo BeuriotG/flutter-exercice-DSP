@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  },
+  "scripts": {
+    "server": "adb -s adb-a2de4583-nzW0of._adb-tls-connect._tcp reverse tcp:3000 tcp:3000 && cd && cd develop/new_app/api/ && npx json-server db.json"
+  }
+}
