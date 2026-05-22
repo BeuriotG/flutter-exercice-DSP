@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:new_app/providers/bottom_navbar_provider.dart';
+import 'package:new_app/providers/favorites_provider.dart';
 import 'package:new_app/services/router_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'theme/app_theme.dart';
@@ -18,6 +19,9 @@ void main() async {
     MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (context) => BottomNavbarProvider()),
+        ChangeNotifierProvider(
+          create: (context) => FavoritesProvider()..load(),
+        ),
       ],
       child: App(),
     ),

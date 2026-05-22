@@ -103,11 +103,6 @@ class _FilterFormState extends State<FilterForm> {
                             programmeArtists: _filterProgramme[index]
                                 .programmeArtists![artistIndex],
                           );
-                          // return Text(
-                          //   _filterProgramme[index]
-                          //       .programmeArtists![artistIndex]
-                          //       .artistName,
-                          // );
                         },
                       ),
                     ],
